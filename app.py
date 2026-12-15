@@ -6,7 +6,7 @@ app = Flask(__name__)
 @app.route("/")
 def home():
     return jsonify(
-        message="Hello from ECS Fargate!",
+        message="Hello from my CI/CD pipeline!",
         version=os.getenv("APP_VERSION", "dev"),
     )
 
